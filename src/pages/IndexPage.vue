@@ -4,8 +4,8 @@
     <q-input
       filled
       v-model="name"
-      label="Your name *"
-      hint="Name and surname"
+      label="ชื่อ-สกุล"
+      hint="ชื่อและนามสกุล"
       lazy-rules
       :rules="[val => (val && val.length > 0) || 'Please type something']"
     />
@@ -14,7 +14,7 @@
       filled
       type="number"
       v-model.number="age"
-      label="Your age *"
+      label="อายุ *"
       lazy-rules
       :rules="[
         val => (val !== null && val !== '') || 'Please type your age',
@@ -22,12 +22,12 @@
       ]"
     />
 
-    <q-toggle v-model="accept" label="I accept the license and terms" />
+    <q-toggle v-model="accept" label="ฉันยอมรับเงื่อนไข" />
 
     <div>
-      <q-btn label="Submit" type="submit" color="primary" />
+      <q-btn label="ยอมรับ" type="submit" color="primary" />
       <q-btn
-        label="Reset"
+        label="ยกเลิก"
         type="reset"
         color="primary"
         flat
@@ -54,14 +54,14 @@ function onSubmit() {
       color: 'red-5',
       textColor: 'white',
       icon: 'warning',
-      message: 'You need to accept the license and terms first'
+      message: 'คุณจำเป็นต้องยอมรับ'
     })
   } else {
     $q.notify({
       color: 'green-4',
       textColor: 'white',
       icon: 'cloud_done',
-      message: 'Submitted'
+      message: 'ข้อมูลได้รับการยืนยัน'
     })
   }
 }

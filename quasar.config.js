@@ -81,7 +81,11 @@ export default defineConfig((/* ctx */) => {
 
       // Quasar plugins
       plugins: [
+<<<<<<< HEAD
         'Notify'
+=======
+          'Notify'
+>>>>>>> e3f7d17 (# This is a combination of 2 commits.)
       ]
     },
 
