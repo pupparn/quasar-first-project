@@ -73,4 +73,6 @@
 import { ref } from 'vue'
 
 const text = ref('')
+
+console.log("67")
 </script>
