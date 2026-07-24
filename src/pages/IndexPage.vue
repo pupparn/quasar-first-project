@@ -1,13 +1,21 @@
 <template>
   <div class="q-pa-md">
     <div class="q-gutter-y-md column" style="max-width: 300px">
+<<<<<<< HEAD
       <q-input color="purple" v-model="text" label="Label">
+=======
+      <q-input color="purple-12" v-model="text" label="ลาเบ้ล 1">
+>>>>>>> iss53
         <template v-slot:prepend>
           <q-icon name="event" />
         </template>
       </q-input>
 
+<<<<<<< HEAD
       <q-input color="purple" filled v-model="text" label="Label">
+=======
+      <q-input color="teal" filled v-model="text" label="หกเจ็ด">
+>>>>>>> iss53
         <template v-slot:prepend>
           <q-icon name="event" />
         </template>
@@ -30,14 +38,14 @@
         bg-color="green"
         filled
         v-model="text"
-        label="Label"
+        label="เห็ดจก"
       >
         <template v-slot:prepend>
           <q-icon name="event" />
         </template>
       </q-input>
 
-      <q-input color="teal" outlined v-model="text" label="Label">
+      <q-input color="teal" outlined v-model="text" label="จกเห็ด">
         <template v-slot:append>
           <q-avatar>
             <img src="https://cdn.quasar.dev/logo-v2/svg/logo.svg" />
@@ -46,11 +54,11 @@
       </q-input>
 
       <q-input
-        color="orange"
+        color="pink"
         standout
         bottom-slots
         v-model="text"
-        label="Label"
+        label="พิมพ์จาก iphone 67 pro max"
         counter
         clearable
       >
